@@ -1,0 +1,14 @@
+{
+  "name": "astrology-api",
+  "version": "1.0.0",
+  "description": "Real astrological calculations in Grok Build: birth charts, transits, synastry, horoscopes and astrocartography lines from the hosted Astrology API MCP server. Sign in with your Astrology API account; no API key needed.",
+  "author": {
+    "name": "ProCoders",
+    "url": "https://astrology-api.io"
+  },
+  "homepage": "https://astrology-api.io/p/mcp-astrology",
+  "repository": "https://github.com/astro-api/astroapi-grok-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["astrology api", "astrology-api", "astrology api mcp", "astroapi"]
+}

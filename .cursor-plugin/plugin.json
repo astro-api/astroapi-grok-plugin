@@ -1,0 +1,15 @@
+{
+  "name": "astrology-api",
+  "displayName": "Astrology API",
+  "version": "1.0.0",
+  "description": "Real astrological calculations for Grok Bot and Cursor: birth charts, transits, synastry, horoscopes and astrocartography lines. Sign in with your Astrology API account; no API key needed.",
+  "author": {
+    "name": "ProCoders",
+    "email": "ok@procoders.tech"
+  },
+  "homepage": "https://astrology-api.io/p/mcp-astrology",
+  "repository": "https://github.com/astro-api/astroapi-grok-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["astrology", "astrology api", "birth chart", "natal chart", "horoscope", "transits", "synastry", "astrocartography"]
+}
